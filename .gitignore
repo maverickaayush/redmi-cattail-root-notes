@@ -1,0 +1,14 @@
+# Device images, partition dumps, keys, and local tool output
+*.img
+*.bin
+*.elf
+*.pem
+*.key
+*.zip
+*.tgz
+*.tar
+*.log
+device-backup/
+downloads/
+.env
+.env.*
