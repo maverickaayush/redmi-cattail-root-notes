@@ -12,3 +12,9 @@ device-backup/
 downloads/
 .env
 .env.*
+
+# Explicitly published, reviewed Redmi assets
+!assets/redmi9-cattail-v12.0.18.0-stock-boot.img
+!assets/redmi9-cattail-v12.0.18.0-stock-preloader.bin
+!assets/redmi9-cattail-v12.0.18.0-scatter.txt
+!assets/redmi9-cattail-v12.0.18.0-magisk-31.1-patched-boot.img
